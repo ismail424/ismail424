@@ -1,8 +1,6 @@
 ![Ismail Sacic](header.png)
 
-Entrepreneur and engineer from Gothenburg, Sweden. I build companies, not just code.
-
-Currently building [Interpreto](https://interpreto.se), AI for the public sector.
+Software engineer from Gothenburg, Sweden. Currently building [Interpreto](https://interpreto.se), AI for the public sector.
 
 ## How I work
 
@@ -18,7 +16,7 @@ I go from bare metal to production software, and from idea to paying customers.
 **Engineering**
 
 - **Autonomous drone, built from scratch.** No off-the-shelf flight controller. We wrote our own firmware on an ESP32, ran a Raspberry Pi as the onboard computer, and integrated the camera and sensor stack ourselves. It flew on our code.
-- **Machine learning since before it was cool.** Trained a NEAT evolutionary algorithm to master Pong through 100 generations of self-play. Years of ML and data mining projects since.
+- **Machine learning.** Trained a NEAT evolutionary algorithm to play Pong through 100 generations of self-play. Years of ML and data mining projects since.
 - **Embedded systems.** Designed and built a battery-powered live transit display on an ESP8266, pulling real time departures from Västtrafik's API onto an OLED.
 - **Full stack, any stack.** Chess platform with AI opponents and multiplayer (React + Java), algorithm visualizers, streaming database with the Twitch API, and real time AI systems at Interpreto. Python, TypeScript, C, C++, Java, whatever the problem needs.
 
