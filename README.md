@@ -1,36 +1,40 @@
+![Ismail Sacic](header.png)
 
-<p align="center">
-  
-  ![This is me](/header.png)
+Entrepreneur and engineer from Gothenburg, Sweden. I build companies, not just code.
 
-```sh-session
-  💻 Tech Enthusiast | 🎓 Chalmers Uni Student | 🚀 Dreamer & Doer
-```
-  
-</p>
+Currently building [Interpreto](https://interpreto.se), AI for the public sector.
 
-## Hey there! 👋
+## How I work
 
-Welcome to my slice of the digital universe. I'm navigating the complexities of Software Engineering at Chalmers, where my life oscillates between awe-inspiring eureka moments and existential debugging crises. Here's the lowdown:
+- **Ship first, polish later.** An idea is worth nothing until someone uses it. I'd rather launch in weeks and learn than plan for months and guess.
+- **Solve boring problems.** The best opportunities hide in unglamorous work like paperwork, admin and processes nobody wants to touch. That's where hours of people's lives are wasted, and where real value gets created.
+- **Own the whole stack.** Product, engineering, infrastructure, sales. Early on you can't afford to only be one thing, so I'm the engineer who talks to customers.
+- **Trust is the product.** Selling AI to governments taught me that compliance, security and reliability aren't checkboxes. They're the moat.
 
-- 🎓 Engrossed in Chalmers' world, where I toggle between software theories and the actual code that runs the world.
-- 🤖 Dabbling in machine learning and data mining, because teaching machines to learn is the closest I've gotten to having a superpower.
-- 🛠️ Expanding my toolkit beyond Python to embrace the full spectrum of tech, from frontend razzle-dazzle to backend wizardry.
+## Track record
 
-## On the Horizon 🌅
+I go from bare metal to production software, and from idea to paying customers.
 
-- I'm all about turning ideas into executable code that sometimes does what I actually intended.
-- Frontend, backend, and everything in between – I'm on it, learning, breaking, and occasionally fixing things.
-- Goals? Revolutionize how we interact with tech, make a few mistakes along the way, and keep the passion for innovation burning.
+**Engineering**
 
----
+- **Autonomous drone, built from scratch.** No off-the-shelf flight controller. We wrote our own firmware on an ESP32, ran a Raspberry Pi as the onboard computer, and integrated the camera and sensor stack ourselves. It flew on our code.
+- **Machine learning since before it was cool.** Trained a NEAT evolutionary algorithm to master Pong through 100 generations of self-play. Years of ML and data mining projects since.
+- **Embedded systems.** Designed and built a battery-powered live transit display on an ESP8266, pulling real time departures from Västtrafik's API onto an OLED.
+- **Full stack, any stack.** Chess platform with AI opponents and multiplayer (React + Java), algorithm visualizers, streaming database with the Twitch API, and real time AI systems at Interpreto. Python, TypeScript, C, C++, Java, whatever the problem needs.
 
-### Tech Languages & Tools 🛠
+**Business**
 
-![Languages I Speak](https://skillicons.dev/icons?i=py,ts,nodejs,react,linux,bash,java,cpp,cs,c)
+- **SMS platform for organizations.** Built an app that lets organizations reach their members by text. Real users, real uptime requirements.
+- **Tessa Wheels.** An e-bike company where we converted regular bikes into electric ones. Hardware, margins and selling a physical product.
+- **Courses for teachers.** Built and sold educational courses. Packaging knowledge into a product people pay for.
+- **Dropshipping.** Ran e-commerce stores early on. Marketing, logistics and real customers.
 
-### Dive Into My World 🌐
+## Background
 
-Curious about what projects I'm tinkering with? Or want to collaborate? Hit me up here: [ismail.sacic.dev](https://ismail.sacic.dev)
+Software Engineering at Chalmers University of Technology, backed by close to a decade of programming for hobby, business and pure fun. I was building long before it was my job, and I'd be building even if it wasn't.
 
-"Here to code, create, and occasionally crash systems. But hey, that's how we learn, right?"
+## Get in touch
+
+Always open to talking with people who are building something.
+
+[ismail.sacic.dev](https://ismail.sacic.dev) · [LinkedIn](https://www.linkedin.com/in/ismail-sacic/)
